@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>家庭连接器 AI</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Family Bridge AI</p>
+          <h1>把爸妈的牵挂，变成更轻松也更持续的家庭连接</h1>
+          <p class="hero-copy">
+            这不是一个万能聊天机器人，而是一个家庭连接器：父母用熟悉的语音方式说出心事，
+            AI 只追问一轮，再把内容沉淀成连接卡和记忆条目，帮助你更容易回应，而不是被重复消息淹没。
+          </p>
+        </div>
+        <div class="hero-panel" id="metricsPanel"></div>
+      </header>
+
+      <main class="layout">
+        <section class="panel parent-panel">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">父母端</p>
+              <h2>微信语音式输入</h2>
+            </div>
+            <button id="resetButton" class="ghost-button" type="button">重置演示数据</button>
+          </div>
+          <div id="promptCard"></div>
+          <div id="parentComposer"></div>
+          <div id="draftSession"></div>
+          <div id="parentResult"></div>
+        </section>
+
+        <section class="panel child-panel">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">子女端</p>
+              <h2>只接收高质量摘要</h2>
+            </div>
+          </div>
+          <div id="cardsList"></div>
+          <div id="relayComposer"></div>
+          <div id="relayList"></div>
+        </section>
+      </main>
+
+      <section class="panel memory-panel">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">记忆层</p>
+            <h2>把能继续聊下去的素材留下来</h2>
+          </div>
+        </div>
+        <div id="storiesList"></div>
+      </section>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
